@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated audio
+*.wav
+*.mp3
+
+# Model weights
+*.safetensors
+*.bin
+
+# Downloaded base model
+Spark-TTS-0.5B/
+
+# System files
+.DS_Store
+
+# Temporary files
+.ipynb_checkpoints/
+
+# Keep the Khmer Romanizer model required by the demo
+!khmer_tts_demo/model.bin
